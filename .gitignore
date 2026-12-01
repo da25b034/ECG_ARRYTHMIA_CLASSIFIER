@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+data/
+runs/
+/predictions.csv
+/reference.csv
+*.dat
+*.atr
